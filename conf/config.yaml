@@ -1,0 +1,15 @@
+defaults:
+  - _self_
+  - dataset: ABIDE
+  - model: cwbrainnet
+  - optimizer: adam
+  - training: basic
+
+main_path: ./CBN
+checkpoints: ./CBN/checkpoints
+
+gpu: 0
+seed: 42
+
+n_fold: 5
+n_iter: 10

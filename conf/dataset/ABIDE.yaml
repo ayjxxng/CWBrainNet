@@ -1,0 +1,11 @@
+name: ABIDE
+data_key: cwt
+
+data_path: ./dataset/ABIDE.npz # Path to dataset (.npz) file. 
+idx_path: ./dataset/ABIDE_index.pkl # Path to index (.pkl) file.
+
+n_channels: 200
+n_frequencies: 16
+n_times: 78
+
+n_classes: 2
